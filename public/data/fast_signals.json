@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:19:49+00:00",
+  "generatedAt": "2026-12-06T03:49:47+00:00",
   "mode": "live",
   "refreshIntervalMinutes": 20,
   "policy": "Vigilancia rápida independiente: detecta eventos y urgencia, pero no modifica el score oficial hasta el pipeline diario.",
@@ -554,27 +554,11 @@
     },
     "AMZN": {
       "ticker": "AMZN",
-      "newsScore": 51.9,
+      "newsScore": 52.6,
       "signal": "neutral",
       "urgency": "high",
-      "signalStrength": 3.7,
+      "signalStrength": 5.3,
       "items": [
-        {
-          "title": "Bank of America delivers a clear 2027 message on Amazon stock - Yahoo Finance",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMXBWTXpQUmI5ZW5zalA4ZzBGR0J3VTd2ZHQzYnFvTXBrdXNBbm9PRDBlZHJUWnk1Wm52U0FUSzJaeHdCbXprcm5xcDYxeGl4a01BS0dlR2FYcC1uUkhNYkc2c2pBVHhQZ1QzQldwUUk2cWN0eWVjcVZkY2xKOFM4d2swaVQxZ25DdlhDc0xCMnRCUTV4X2Q3anAyajg?oc=5",
-          "publishedAt": "Sun, 06 Dec 2026 02:37:00 GMT",
-          "sentiment": "neutral",
-          "eventType": "regulación",
-          "duration": "structural",
-          "confidence": 0.45,
-          "relevance": 0.69,
-          "novelty": 1,
-          "entityMatched": true,
-          "impactWeight": 0.0,
-          "id": "04088ac7b2524100376c",
-          "firstSeenAt": "2026-12-06T03:19:49+00:00"
-        },
         {
           "title": "Jeff Bezos gave away $629 million in Amazon stock in 2026, less than 0.3% of his stake - Fortune",
           "source": "Fortune",
@@ -585,11 +569,27 @@
           "duration": "temporary",
           "confidence": 0.45,
           "relevance": 0.69,
-          "novelty": 0.909,
+          "novelty": 1,
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "38a40e9478d3bb976b22",
           "firstSeenAt": "2026-12-02T11:00:26+00:00"
+        },
+        {
+          "title": "Netflix vs. Amazon: Which Stock Holds Up Better If Streaming Growth Keeps Slowing? - Yahoo Finance",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOakg5Q052Y29sMVV1X1B5TmRTNDc4c2ItdXZOSnp6WVUxTUVGeXNDWEhYR0ZLWXZGV3dRV29jdmhTaEZQRkg3NGQ1a29EZy1EWENCdzhLYmR1NkxwR3JCa1dNV1dXdGtZdm9rTy1PYzBjU0ttelZWbW8xcjdKa2RfQzBCUmpiMUFmWEpfc2IyRDV5RnpPV29RZXJ3?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 11:37:02 GMT",
+          "sentiment": "positive",
+          "eventType": "mercado",
+          "duration": "temporary",
+          "confidence": 0.58,
+          "relevance": 0.69,
+          "novelty": 0.917,
+          "entityMatched": true,
+          "impactWeight": 0.3669,
+          "id": "e3b3dd392574ac5f2d60",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
         },
         {
           "title": "Amazon Stock Dips: What's Going On? - Benzinga",
@@ -601,7 +601,7 @@
           "duration": "temporary",
           "confidence": 0.45,
           "relevance": 0.69,
-          "novelty": 0.857,
+          "novelty": 0.875,
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "857b9d5c095baed172d0",
@@ -633,9 +633,9 @@
           "duration": "temporary",
           "confidence": 0.58,
           "relevance": 0.69,
-          "novelty": 0.882,
+          "novelty": 0.333,
           "entityMatched": true,
-          "impactWeight": 0.3531,
+          "impactWeight": 0.1334,
           "id": "02a63a243b56f6388f2f",
           "firstSeenAt": "2026-12-05T16:29:22+00:00"
         },
@@ -672,20 +672,20 @@
           "firstSeenAt": "2026-12-04T23:58:52+00:00"
         },
         {
-          "title": "Amazon is borrowing like it’s 1999: New $13B convertible bond sale comes as AI spending outruns cash - GeekWire",
-          "source": "GeekWire",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOVRVbzFqX1FKdGl3d3dlLVRPS1kxRjc1Y3JMQWVMY01peHdjcnZSZmw3ODRYRGUwUTlGSVRWX05LbmNWX3VLdGdoVl9LQy1pREtHQmdnVWVUOFk2azQxLVhtTTZVZWt6d3NmaGlrZ2c5LWZPME5zNHRLbFRmTG9kOGN6c0wxODdBWWxHN3Y4ckplVllVYVUtMXJCVTBYT1NDX0ZnaWVHU3dNNWxhRFU5S0MwUXV2a2hXbUdmWjlyUHlOR2pYV3JR?oc=5",
-          "publishedAt": "Tue, 01 Dec 2026 14:57:36 GMT",
+          "title": "Amazon Blue Origin Deal: 144 New Glenn Launches - shattered.io",
+          "source": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWItMng1a015b3NIaUVFeWxVcE1ZUjMxUWdPdF9VMHRaNjgxSzIxQ3lhaEV2dVFzb3BNOWJPNzFhTHBobjBuOFBsNTdXS0hKb3k3bWlRYTlwOVotd0Ytc2Q3b1FPVVltMDJlSG1lUTV1UW5jOEVJMi1RMm9feTZHdFpnVXlyVW5OUVU2Y0Q4U3A?oc=5",
+          "publishedAt": "Sun, 06 Dec 2026 03:44:59 GMT",
           "sentiment": "neutral",
-          "eventType": "mercado",
-          "duration": "temporary",
+          "eventType": "producto",
+          "duration": "medium",
           "confidence": 0.45,
           "relevance": 0.69,
-          "novelty": 0.947,
+          "novelty": 0.929,
           "entityMatched": true,
           "impactWeight": 0.0,
-          "id": "049f96c4c50039cf1c09",
-          "firstSeenAt": "2026-12-05T22:51:06+00:00"
+          "id": "92169b0809fbbbf95bce",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
         }
       ]
     },
@@ -834,10 +834,10 @@
       "signalStrength": 0.0,
       "items": [
         {
-          "title": "Meta Platforms Has Been Dead Money This Year. Here's Why You Should Buy the Dip. - Yahoo Finance",
+          "title": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
           "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVkZ6SmJ3cXhvQlN1aUFGVVpSNVUzM0J1UllkMEJETnRHSDlKX245UFFxQjNMc3dUYmhGMXhuMTJMQW1RN2Fqd1VDYS1NTDlZd3hOdjBtaTNoMF93aGFscjhMNHlBUFZHMzlHbTZhSkxFOUxWNmpmYU9WRG5TU0hVOFVQR0t5UV9keU1GVnFuM2NlLWxaRFppRl9zN20?oc=5",
-          "publishedAt": "Sat, 05 Dec 2026 18:50:02 GMT",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjZ3c2tkNXRjeXVBeERBV0VZMWhlNW44VEtDSnR1QU9VRmV4UFhsWDF5MEpLOEpSeS1aNDJWNHJROEVkUTVLRGhfdm1xTWU4eFhKdEFoOFFUSlFRSGhWaU1ncGxNS0NSekJMM2pKRlRVaTBfLU9HTGxjZHpST1YwM0J5cmZRX25wZ09RU1poYzg3alVjaUEzWkk0eUE?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 21:45:03 GMT",
           "sentiment": "neutral",
           "eventType": "mercado",
           "duration": "temporary",
@@ -846,8 +846,8 @@
           "novelty": 1,
           "entityMatched": true,
           "impactWeight": 0.0,
-          "id": "247f9c2b2ca3875706b3",
-          "firstSeenAt": "2026-12-05T22:51:06+00:00"
+          "id": "f680e1087f4e410aacaf",
+          "firstSeenAt": "2026-12-04T08:19:34+00:00"
         },
         {
           "title": "How To Protect Meta Stock Gains In Your Savings - Trefis",
@@ -859,7 +859,7 @@
           "duration": "temporary",
           "confidence": 0.45,
           "relevance": 0.69,
-          "novelty": 0.958,
+          "novelty": 0.8,
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "9be46eb111946d122f26",
@@ -875,7 +875,7 @@
           "duration": "temporary",
           "confidence": 0.45,
           "relevance": 0.69,
-          "novelty": 0.912,
+          "novelty": 0.923,
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "221d91fe33113dcc7bcd",
@@ -891,11 +891,27 @@
           "duration": "temporary",
           "confidence": 0.45,
           "relevance": 0.85,
-          "novelty": 0.857,
+          "novelty": 0.8,
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "ca55319944f190d67f28",
           "firstSeenAt": "2026-12-06T03:19:49+00:00"
+        },
+        {
+          "title": "Why is Meta Platforms stock sliding today? - Investing.com",
+          "source": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN2xlVjZxV0dwOXJCUDd4TVFkdnl0TFpyNW9tVDhJX0VVSVlaNTJlOERGWW5rOGIzcHJ0eGdDZTF6OElYUlc3RlBkc21keFNnTnNEcG4tWjE2QkJhU2RsRWo3bGpRclI0bVlHNWItMEc5UThUbWhsbWVDNHJQZUZqUHRNbG11NW1nMXBacVFacUhla21yaFpRcnk2ZWhOeXE4Y1drcDZ3?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 15:23:05 GMT",
+          "sentiment": "neutral",
+          "eventType": "mercado",
+          "duration": "temporary",
+          "confidence": 0.45,
+          "relevance": 0.85,
+          "novelty": 0.714,
+          "entityMatched": true,
+          "impactWeight": 0.0,
+          "id": "2d2d43cbdff149e546a8",
+          "firstSeenAt": "2026-12-05T16:29:22+00:00"
         },
         {
           "title": "Meta Platforms (NASDAQ:META) Fits the GARP Growth-at-a-Reasonable-Price Profile - ChartMill",
@@ -907,7 +923,7 @@
           "duration": "temporary",
           "confidence": 0.45,
           "relevance": 0.85,
-          "novelty": 0.88,
+          "novelty": 0.882,
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "df8e940954b856151c0b",
@@ -930,26 +946,10 @@
           "firstSeenAt": "2026-12-05T16:29:22+00:00"
         },
         {
-          "title": "Why is Meta Platforms stock sliding today? - Investing.com",
-          "source": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN2xlVjZxV0dwOXJCUDd4TVFkdnl0TFpyNW9tVDhJX0VVSVlaNTJlOERGWW5rOGIzcHJ0eGdDZTF6OElYUlc3RlBkc21keFNnTnNEcG4tWjE2QkJhU2RsRWo3bGpRclI0bVlHNWItMEc5UThUbWhsbWVDNHJQZUZqUHRNbG11NW1nMXBacVFacUhla21yaFpRcnk2ZWhOeXE4Y1drcDZ3?oc=5",
-          "publishedAt": "Thu, 03 Dec 2026 15:23:05 GMT",
-          "sentiment": "neutral",
-          "eventType": "mercado",
-          "duration": "temporary",
-          "confidence": 0.45,
-          "relevance": 0.85,
-          "novelty": 0.769,
-          "entityMatched": true,
-          "impactWeight": 0.0,
-          "id": "2d2d43cbdff149e546a8",
-          "firstSeenAt": "2026-12-05T16:29:22+00:00"
-        },
-        {
-          "title": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
+          "title": "Meta Platforms Has Been Dead Money This Year. Here's Why You Should Buy the Dip. - Yahoo Finance",
           "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjZ3c2tkNXRjeXVBeERBV0VZMWhlNW44VEtDSnR1QU9VRmV4UFhsWDF5MEpLOEpSeS1aNDJWNHJROEVkUTVLRGhfdm1xTWU4eFhKdEFoOFFUSlFRSGhWaU1ncGxNS0NSekJMM2pKRlRVaTBfLU9HTGxjZHpST1YwM0J5cmZRX25wZ09RU1poYzg3alVjaUEzWkk0eUE?oc=5",
-          "publishedAt": "Thu, 03 Dec 2026 21:45:03 GMT",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVkZ6SmJ3cXhvQlN1aUFGVVpSNVUzM0J1UllkMEJETnRHSDlKX245UFFxQjNMc3dUYmhGMXhuMTJMQW1RN2Fqd1VDYS1NTDlZd3hOdjBtaTNoMF93aGFscjhMNHlBUFZHMzlHbTZhSkxFOUxWNmpmYU9WRG5TU0hVOFVQR0t5UV9keU1GVnFuM2NlLWxaRFppRl9zN20?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 18:50:02 GMT",
           "sentiment": "neutral",
           "eventType": "mercado",
           "duration": "temporary",
@@ -958,8 +958,8 @@
           "novelty": 0.714,
           "entityMatched": true,
           "impactWeight": 0.0,
-          "id": "f680e1087f4e410aacaf",
-          "firstSeenAt": "2026-12-04T08:19:34+00:00"
+          "id": "247f9c2b2ca3875706b3",
+          "firstSeenAt": "2026-12-05T22:51:06+00:00"
         }
       ]
     },
@@ -1277,22 +1277,6 @@
           "firstSeenAt": "2026-12-05T22:51:06+00:00"
         },
         {
-          "title": "Bank of America delivers a clear 2027 message on Amazon stock - Yahoo Finance",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMXBWTXpQUmI5ZW5zalA4ZzBGR0J3VTd2ZHQzYnFvTXBrdXNBbm9PRDBlZHJUWnk1Wm52U0FUSzJaeHdCbXprcm5xcDYxeGl4a01BS0dlR2FYcC1uUkhNYkc2c2pBVHhQZ1QzQldwUUk2cWN0eWVjcVZkY2xKOFM4d2swaVQxZ25DdlhDc0xCMnRCUTV4X2Q3anAyajg?oc=5",
-          "publishedAt": "Sun, 06 Dec 2026 02:37:00 GMT",
-          "sentiment": "neutral",
-          "eventType": "regulación",
-          "duration": "structural",
-          "confidence": 0.45,
-          "relevance": 0.85,
-          "novelty": 0.643,
-          "entityMatched": true,
-          "impactWeight": 0.0,
-          "id": "04088ac7b2524100376c",
-          "firstSeenAt": "2026-12-06T03:19:49+00:00"
-        },
-        {
           "title": "Bank of America: At 9.3 Times 2027 Earnings, The Selloff Has Gone Too Far - Seeking Alpha",
           "source": "Seeking Alpha",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUFwS0FET1kwZ0hfSkdvQkFwNlJfTy0tdG9HYmRJQWJNbGliWUJFa09JRF9LU3pEVEdFTG1uUHRVWlIxcEVrQk1ENW8yck8yTF8zUVB3Y2pPOFBiOWl5REdyWUI0SXZxQ2ZQb2tQQUQzSzdpUHJ2eWNQNlo5TzVmWUtoS1NoMUZTbjMzb2VZbDdwYzAxYnJTNlBlWU1Ca2pGbU5kUFc0RXZiR2tKU3BPR19B?oc=5",
@@ -1302,7 +1286,7 @@
           "duration": "structural",
           "confidence": 0.45,
           "relevance": 0.85,
-          "novelty": 0.85,
+          "novelty": 0.9,
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "cde63bea3febba9dd7c2",
@@ -1371,6 +1355,22 @@
           "impactWeight": -0.4361,
           "id": "e75d3ca51f60176e0ca6",
           "firstSeenAt": "2026-12-06T03:19:49+00:00"
+        },
+        {
+          "title": "October 23, 2026 - Bank of America",
+          "source": "Bank of America",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVXdQa2tSRnJwT2xFQllBU2tRQ0pRcXNhSTBQLWhMWUtwUHRpam96aEpXNGs2UlpNcnVXN3lnanl5Z3l6Y3pvajlGODhEbUt6R09YYVI2aks3QUdWZjAyT3A5aTBOT19mOUs4VG5VTzN5ekNCSXdrSzRMRThiZ3ZDMDVYZEprSElwR0Q2bWZpNE5jQkhzTWMza0Q1VWdqbVozcnNsVGJhZ2xENnpHVXpGZDktRzA1VmtncUY5ZW15T3R4XzU4?oc=5",
+          "publishedAt": "Fri, 23 Oct 2026 07:00:00 GMT",
+          "sentiment": "neutral",
+          "eventType": "regulación",
+          "duration": "structural",
+          "confidence": 0.45,
+          "relevance": 0.85,
+          "novelty": 0.818,
+          "entityMatched": true,
+          "impactWeight": 0.0,
+          "id": "315bf23d4112f8ee7acf",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
         }
       ]
     },
@@ -1615,22 +1615,6 @@
           "firstSeenAt": "2026-12-03T21:37:00+00:00"
         },
         {
-          "title": "Johnson & Johnson stock target held at $280 by RBC ahead of key review - Investing.com",
-          "source": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWUlSTTVqbWoxZ2dNR2dfazBpamp2MlBfRmRValJtRVRNY3U4b0s2OTFsbXU0SHJmT08zSnpaUElSOWdjUjFVcm1idTZ1UEtWUTBGcEJ2bU03VnRabFJXcWdhSEFXcUw2SjBnSEw1dXVlN2xKM09ueEI1UGFISmV1UEJwYVl0S1ZmY0I3Y0ZrdnZkX3FVWl8wdy1KSE9SamJRNVh3NmtjeFlObngtUGtjajJfeGVuQ09GVlF5WjB0dnUxOFRCODE0?oc=5",
-          "publishedAt": "Mon, 30 Nov 2026 12:24:23 GMT",
-          "sentiment": "neutral",
-          "eventType": "mercado",
-          "duration": "temporary",
-          "confidence": 0.45,
-          "relevance": 0.69,
-          "novelty": 0.864,
-          "entityMatched": true,
-          "impactWeight": 0.0,
-          "id": "cea46974256d2408b554",
-          "firstSeenAt": "2026-12-06T03:19:49+00:00"
-        },
-        {
           "title": "Johnson & Johnson stock falls despite strong earnings as investors focus on medtech unit - Yahoo Finance",
           "source": "Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSkZTQ0gzRndhUVMzeFdnb3Zjby00R0FuX0s2LUhhWERXSzd1dnlCSmt2Q3BYd2NMQVVOWmdacTBTT3N1dmVfVTF4WWhONWhNLVRHWVBhMkgzTmVQMjlFMmJBbk9SYl9lRVU0VVo2WXdPZE5YYjE0RDByM3N5cWdSdWM3dklfNUw2aHc3dngyR3VrNHg3a1g5SGMyMUNxN0t1U1JYTmlUak00N1NRbUl3YV82MWl0bFhYM0hwUFpUblVMTjRuQjI5UGxMbVYwV2dvZFJQTVJ6STRGLWRv?oc=5",
@@ -1645,6 +1629,22 @@
           "impactWeight": 0.0,
           "id": "947f5e521356db4a419b",
           "firstSeenAt": "2026-12-05T16:29:22+00:00"
+        },
+        {
+          "title": "Why Johnson & Johnson’s Dividend Has Less Slack - Trefis",
+          "source": "Trefis",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTJ4dFlpNDdqRENDQW9QaFU3eENWWU8tcGxMamh1ZExud244NW9ER3NNVzJoS3h0bHdPU3hvcGxNdWdwWHFBbnB0UkZ3enhVNkJvQW80Q0hlUGtKMXM4R01seDlwZ2NxMnpSRTFDWk56MUk4ckExZ0UwdjI2aDRJWVU4bDBPak95ZnFUc0NzUy1QV2VyaEt2SGx0empqVkJhQlAxMy1ZZ2g?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 09:04:10 GMT",
+          "sentiment": "neutral",
+          "eventType": "mercado",
+          "duration": "temporary",
+          "confidence": 0.45,
+          "relevance": 0.69,
+          "novelty": 0.833,
+          "entityMatched": true,
+          "impactWeight": 0.0,
+          "id": "b023a19f2d73c1ef93b9",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
         }
       ]
     },
@@ -2316,20 +2316,20 @@
           "firstSeenAt": "2026-12-04T23:58:52+00:00"
         },
         {
-          "title": "Chevron (CVX) Stock Trades At A Discount As Its 123% Run Continues - Yahoo Finance",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1V1UmRiYi1NNHUyVVVNb2p3OHJoTHZBRU1QaURtbjFJc1lDV2MxTVVzNGhEZy1jUlo3VUlqRU9id2EydDhTZnl3SWZMbHZKNUV6a3NtNzdxa2Y4WUVwUHJVYTBHMG9zLWdvMjZ2M09FUUVrQ1lPQ05kX2oyVmNVUWJZZk9JbG1xUE5WZi1VbUlRNWpObUZnTnRJMmZzZ1E?oc=5",
-          "publishedAt": "Mon, 30 Nov 2026 16:08:07 GMT",
+          "title": "What's Going On With Chevron Stock On Friday? - Benzinga",
+          "source": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYzY0aTMwUW51Y2E3VjVfNVNnWnVqeUtHTE14RFp6eGg4Y1FMa1ZQbl93Z2VHQ1kxMnFVOWVJSWRpZ3U3bngxSnRBelgtZ1NPdmZvMUF6dFFlUnl3VWJfekhCV19WWDR4RUlVYTFXVWJjMHRxYTJPMU1FWFdUUTlIbVQtR1ZnWjdDVXRlS0x1RUhoNmQ2WU5zTWN2RmdnQVNvWWNqb19Eaw?oc=5",
+          "publishedAt": "Fri, 27 Nov 2026 13:44:21 GMT",
           "sentiment": "neutral",
           "eventType": "mercado",
           "duration": "temporary",
           "confidence": 0.45,
-          "relevance": 0.85,
-          "novelty": 0.789,
+          "relevance": 0.69,
+          "novelty": 0.857,
           "entityMatched": true,
           "impactWeight": 0.0,
-          "id": "04f68907ddda3e4799af",
-          "firstSeenAt": "2026-12-05T22:51:06+00:00"
+          "id": "c4756194511cc2be2929",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
         }
       ]
     },
@@ -2357,22 +2357,6 @@
           "firstSeenAt": "2026-11-30T23:42:42+00:00"
         },
         {
-          "title": "PS5 Pro restock: Walmart had it in stock the last two Wednesdays at 9pm ET, so be ready tonight - The Shortcut",
-          "source": "The Shortcut",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yclBDLVZyUldpOVg4cVpjeXJza19CNjBqOUpzekxMcnhVMWwyaXNlVjBRUWtVZDljalVWc1A1MFRXeWdJcThaMWZ5Xzk1R2t4TGd4Ti1RQWlnb29UX3pyRkpRckY5UXVzank0aFc3aXlVVEdZMHc?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 06:06:00 GMT",
-          "sentiment": "neutral",
-          "eventType": "mercado",
-          "duration": "temporary",
-          "confidence": 0.45,
-          "relevance": 0.69,
-          "novelty": 0.889,
-          "entityMatched": true,
-          "impactWeight": 0.0,
-          "id": "35baa0a2fd28a41e4ea5",
-          "firstSeenAt": "2026-12-02T11:00:26+00:00"
-        },
-        {
           "title": "What Would Thinner Margins Do To Walmart Stock? - Trefis",
           "source": "Trefis",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYm8yOHVsZDVqeFpmTUlhVlpNVG1OcTJuNlMxRUU2VXlPaE1MMTVBbENmWE55aHNQcExOTVNzODc4WHhtMU1UMG5pcXE0cS14R0NhZXhoX0x1ZTlBOGNNMUxXWktaT0pzVm1BWnFGeXF4OE5xYjNYazg1akYwdW9nbG5TeDREanh6TTVEd2NXOG5ScnBuYkRfeTVucXYyWlR0V19xajFMd05Ddw?oc=5",
@@ -2387,6 +2371,22 @@
           "impactWeight": 0.0,
           "id": "987ed99be70a1a7f63a8",
           "firstSeenAt": "2026-12-04T17:09:50+00:00"
+        },
+        {
+          "title": "PS5 Pro restock: Walmart had it in stock the last two Wednesdays at 9pm ET, so be ready tonight - The Shortcut",
+          "source": "The Shortcut",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yclBDLVZyUldpOVg4cVpjeXJza19CNjBqOUpzekxMcnhVMWwyaXNlVjBRUWtVZDljalVWc1A1MFRXeWdJcThaMWZ5Xzk1R2t4TGd4Ti1RQWlnb29UX3pyRkpRckY5UXVzank0aFc3aXlVVEdZMHc?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 06:06:00 GMT",
+          "sentiment": "neutral",
+          "eventType": "mercado",
+          "duration": "temporary",
+          "confidence": 0.45,
+          "relevance": 0.69,
+          "novelty": 0.889,
+          "entityMatched": true,
+          "impactWeight": 0.0,
+          "id": "35baa0a2fd28a41e4ea5",
+          "firstSeenAt": "2026-12-02T11:00:26+00:00"
         },
         {
           "title": "Weis Markets (WMK) Stock Looks Reasonable Given Its Earnings Profile - Yahoo Finance",
@@ -2437,22 +2437,6 @@
           "firstSeenAt": "2026-12-05T22:51:06+00:00"
         },
         {
-          "title": "Walmart Tops Q3 Forecasts; Why The Stock Is Lower - Investor's Business Daily",
-          "source": "Investor's Business Daily",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40RDFKWTRxU0htcEJBRF82RmtWeU42VDJrRUlya0F3Y0pZZk9wN1hQaWRNRkR3OW5taGJFYUkzU2I4eUlLYkdmMkppTTdmWkFuSTdCV0x2ZENRQzc0NUNDR05RQTZ3NXVvRTJBc19WZw?oc=5",
-          "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "sentiment": "neutral",
-          "eventType": "mercado",
-          "duration": "temporary",
-          "confidence": 0.45,
-          "relevance": 0.69,
-          "novelty": 0.769,
-          "entityMatched": true,
-          "impactWeight": 0.0,
-          "id": "74245150f86e419dda1d",
-          "firstSeenAt": "2026-12-05T16:29:22+00:00"
-        },
-        {
           "title": "Walmart Post-Earnings: Stock Helped By Market Turmoil - Seeking Alpha",
           "source": "Seeking Alpha",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTXNRQmhROU9yY0tzTzVKUlVhWHRWUTNKQzF5cVBhRUUzSjdOSWN2WkI5NllLVU1MWmpoRDZlWnI4MWdGMkZLQ3QwNnBQLXpjQWJNYXp3ODdZaTRjZFZXQ2FnSlFUb2hONm9vZTA5djg3clpQb3ZyN0tvWnV5Vm9oRENsb29HdG5vOU1RRzNjX2VlVDhmbWlvSQ?oc=5",
@@ -2466,6 +2450,22 @@
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "9d4c44a6bff9714242ac",
+          "firstSeenAt": "2026-12-05T16:29:22+00:00"
+        },
+        {
+          "title": "Walmart Tops Q3 Forecasts; Why The Stock Is Lower - Investor's Business Daily",
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40RDFKWTRxU0htcEJBRF82RmtWeU42VDJrRUlya0F3Y0pZZk9wN1hQaWRNRkR3OW5taGJFYUkzU2I4eUlLYkdmMkppTTdmWkFuSTdCV0x2ZENRQzc0NUNDR05RQTZ3NXVvRTJBc19WZw?oc=5",
+          "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "sentiment": "neutral",
+          "eventType": "mercado",
+          "duration": "temporary",
+          "confidence": 0.45,
+          "relevance": 0.69,
+          "novelty": 0.769,
+          "entityMatched": true,
+          "impactWeight": 0.0,
+          "id": "74245150f86e419dda1d",
           "firstSeenAt": "2026-12-05T16:29:22+00:00"
         }
       ]
@@ -2558,22 +2558,6 @@
           "firstSeenAt": "2026-12-03T21:37:00+00:00"
         },
         {
-          "title": "Costco Wholesale (COST) Stock Looks Above Fair Value After Its 114% Five Year Run - Simply Wall St",
-          "source": "Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM0ZKZ0t3WkM4WTB2WElTZlp4MzItMkc1R1ZraFNoLWJDUVpEcy1CUTdLakdJMk1vRXk5eldXX2RmV19FTU5JMU5iaXhqeUJyWlZiM2djQUZvTURjcndubkFZeXJjNHFkNXBaUEFyYkQzNmVkR0ljMFQ2SlN4M29OU1hKMURhaDRONlotQ3drLUlaRzl1NTJMNXV4VnQxMmNzWEx4dVI2dWI5Rk5DemdlUjVJNnE1WG13YWY2UmYzSy1nTHlJTmU4U0Q5MmNPYUhqVFlMWlZCakx4OTE3N2fSAeMBQVVfeXFMTWx5bE5lWGtVSkxaZWoybFk0bEphcHZ2Q1hDSFVVSWtRM0I4YkxxQ3ZPekhFRndZRGI0T3BPY212b1FPRHN5OFM1djRfc01wRzdyeEpxWm9ZYVhaZkRvVTZrSDJ4b25FRm0zdFUyUFdnVFg0TWlnUUdLamZFdnk5cFUwQ29fVjVDNmpFaFpadlBPTkpmdnhMNjRZZGEzeFVtSExwYmxaYWNzSlF0dUJPWkg1c3ZCUnJua1JpWlMySzd6ZnAwZm41R2M3aEZDUkpoZzZhY1A3VzJaMjVlUnNBMWpPODQ?oc=5",
-          "publishedAt": "Sat, 05 Dec 2026 06:11:40 GMT",
-          "sentiment": "neutral",
-          "eventType": "mercado",
-          "duration": "temporary",
-          "confidence": 0.45,
-          "relevance": 1.0,
-          "novelty": 0.893,
-          "entityMatched": true,
-          "impactWeight": 0.0,
-          "id": "47ca5cd58db9fff15e5d",
-          "firstSeenAt": "2026-12-05T07:26:55+00:00"
-        },
-        {
           "title": "Costco shoppers stock up in November as tech outages factor in (COST:NASDAQ) - Seeking Alpha",
           "source": "Seeking Alpha",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNU5Ja3AzVUJLbW9vbk51RGVWTllvdjZyMFIxaV9EWVpYenB4MjQ5cnpRbDJBaC1sY1FKRUQ0enJwaHFnUXZucWxjbDllYVhpZGtzdG1YZW0tdEZFbUVwelJXdnpvQk9XTXVqR0VLdVk2OGFndllqQ1AzZVdfNDVUSDl6TFp0aUQ3RkZCbm1XV3h1M3Q0NndudEd6dVZnVldKNmc?oc=5",
@@ -2588,6 +2572,22 @@
           "impactWeight": 0.0,
           "id": "e5c6823b6f5286ce1ddc",
           "firstSeenAt": "2026-12-05T22:51:06+00:00"
+        },
+        {
+          "title": "Costco Wholesale (COST) Stock Looks Above Fair Value After Its 114% Five Year Run - Simply Wall St",
+          "source": "Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM0ZKZ0t3WkM4WTB2WElTZlp4MzItMkc1R1ZraFNoLWJDUVpEcy1CUTdLakdJMk1vRXk5eldXX2RmV19FTU5JMU5iaXhqeUJyWlZiM2djQUZvTURjcndubkFZeXJjNHFkNXBaUEFyYkQzNmVkR0ljMFQ2SlN4M29OU1hKMURhaDRONlotQ3drLUlaRzl1NTJMNXV4VnQxMmNzWEx4dVI2dWI5Rk5DemdlUjVJNnE1WG13YWY2UmYzSy1nTHlJTmU4U0Q5MmNPYUhqVFlMWlZCakx4OTE3N2fSAeMBQVVfeXFMTWx5bE5lWGtVSkxaZWoybFk0bEphcHZ2Q1hDSFVVSWtRM0I4YkxxQ3ZPekhFRndZRGI0T3BPY212b1FPRHN5OFM1djRfc01wRzdyeEpxWm9ZYVhaZkRvVTZrSDJ4b25FRm0zdFUyUFdnVFg0TWlnUUdLamZFdnk5cFUwQ29fVjVDNmpFaFpadlBPTkpmdnhMNjRZZGEzeFVtSExwYmxaYWNzSlF0dUJPWkg1c3ZCUnJua1JpWlMySzd6ZnAwZm41R2M3aEZDUkpoZzZhY1A3VzJaMjVlUnNBMWpPODQ?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 06:11:40 GMT",
+          "sentiment": "neutral",
+          "eventType": "mercado",
+          "duration": "temporary",
+          "confidence": 0.45,
+          "relevance": 1.0,
+          "novelty": 0.875,
+          "entityMatched": true,
+          "impactWeight": 0.0,
+          "id": "47ca5cd58db9fff15e5d",
+          "firstSeenAt": "2026-12-05T07:26:55+00:00"
         },
         {
           "title": "Costco’s Upcoming $30 Special Dividend Is Twice the Size of Its Last Special Payout. Is This the Most Unstoppable Consumer Staples Stock to Buy Now? - The Motley Fool",
@@ -3243,22 +3243,6 @@
           "firstSeenAt": "2026-12-05T16:29:22+00:00"
         },
         {
-          "title": "If You Invested $1000 In GE Aerospace Stock 5 Years Ago, You Would Have This Much Today - Benzinga",
-          "source": "Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOenB2SENULUZLZTkxdkZXQl8zYjJKZE9zRHUwZ3k1SmtXZVp5cFlhU2RXS21nZjIyMnZTQ1BFbDYwWV9SNmtiV196ejdNcU1jR3ladEkzQ3Z1MTRPTXRscGZLa056VHdVYUstQjdEbklvUGVPTHhSS0xIWnNyMkhtZzRnNEVEaXBxMVlGX0k4UTh0WERXRFFCaklReUZVZHF4SFQ0OGJIbHVUSW1oYXZFZW9WNHhhNml5eDY3N0hfYw?oc=5",
-          "publishedAt": "Tue, 01 Dec 2026 21:30:25 GMT",
-          "sentiment": "neutral",
-          "eventType": "mercado",
-          "duration": "temporary",
-          "confidence": 0.45,
-          "relevance": 0.69,
-          "novelty": 0.632,
-          "entityMatched": true,
-          "impactWeight": 0.0,
-          "id": "7f8af13ede3b4e2a03bd",
-          "firstSeenAt": "2026-12-05T16:29:22+00:00"
-        },
-        {
           "title": "Are You Overpaying For GE Aerospace Stock Versus Its Rivals? - Trefis",
           "source": "Trefis",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORVVwWnNTWVhtVnJQVjZZdnpHQ1BVaHkzQ1RZYjZLbEtrZ1dLRU95b1NhT01mdVZBSnA5X0tpanBKdXljNldhU1otYS03WlJVMlAwMWpNYWxSZmhBRGJvQk1HNkhmM19SLTctZ0RqTGU1WTZCeXVBRVNoUmVBSE5rU2F3TkRZaTVwSkhxYTNZb0R5RHNlbnJPZko4c2E2akZqeS1VTFlfZnNMTTVaS0xwclNmOXMzZGdibnc?oc=5",
@@ -3289,6 +3273,22 @@
           "impactWeight": 0.0,
           "id": "1b06a4845dc4611073c3",
           "firstSeenAt": "2026-12-06T03:19:49+00:00"
+        },
+        {
+          "title": "GE Vernova Eyes Over $250 Billion Backlog in 2027. Could the Stock Rally? - The Motley Fool",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWWlQNlZBVUVlQTVtc2lyVm12TjJDMC10N2RURWwwX09GSUtXTjYta2lmTnpyUDNpMEV0Z0RtZDNzWUtDZGJzWlotR29kR2k5RFlCSXB0VmhyZU5uWHI3UDR4VnBnVVE1bU1mY053aDdFTW83S0k0dFRlVEc4VHdnVThJcHhMMnpMSE0xZWxVa255LTlrSXJfa01RRkx0ZUhQWXBORWM0Y1FkclhBeHAwWXFSS095dXc?oc=5",
+          "publishedAt": "Fri, 04 Dec 2026 15:45:02 GMT",
+          "sentiment": "neutral",
+          "eventType": "mercado",
+          "duration": "temporary",
+          "confidence": 0.45,
+          "relevance": 0.35,
+          "novelty": 0.762,
+          "entityMatched": false,
+          "impactWeight": 0.0,
+          "id": "b87ba22988713f017068",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
         }
       ]
     },
@@ -3348,22 +3348,6 @@
           "firstSeenAt": "2026-12-03T13:14:59+00:00"
         },
         {
-          "title": "United Parcel Service (NYSE:UPS): A High-Yield Dividend Stock With Strong Quality Ratings, But Sustainability Questions - ChartMill",
-          "source": "ChartMill",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZ0ZKdGl1LVRPQ1hfdmVwWWZVVGwxYUZ5RkVtRGdGd3J0cG1iVndRRjFiZG03MU9zaEljMWpNdnlnMnJiUEN6eG5aUUFfWXRnM1A4QkhFVlNyZDBrVWdDc0t0eGNmdTg1ZFhKVWF6aTEyZFFhc3NCc1ktb3JHeHZ3NWFaOUk4OUFNc01VYWNBdlJzMTh1ZWJYTVBOZmxoSEw2VXQ4NlM5NmQxUmV0RTVoZ2ZINzdVZ0dwbHZMbThmV01helo3RWM2OGhPSXBPZ0c5YkM0VnhPQUpZd0E5aXREQnJVaGo5cTAzRXRIZnNnZkQ5UElibGhCOQ?oc=5",
-          "publishedAt": "Sat, 05 Dec 2026 10:20:36 GMT",
-          "sentiment": "neutral",
-          "eventType": "producto",
-          "duration": "medium",
-          "confidence": 0.45,
-          "relevance": 1.0,
-          "novelty": 0.917,
-          "entityMatched": true,
-          "impactWeight": 0.0,
-          "id": "9985436d7d50a13f5543",
-          "firstSeenAt": "2026-12-05T16:29:22+00:00"
-        },
-        {
           "title": "United Parcel Service Stock: Is UPS Outperforming the Industrials Sector? - Barchart.com",
           "source": "Barchart.com",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObXB2akdOQ1JvQVdYcEhzbFNhdUN5SlhLanhCbnB6NnA2cHE4dnZlb3ltcmk5ZWNZRl8yVDRxWE5xdVdvdDFhX09yMkdsR1dOT2lLQWpFLThTblJRZkRPSEg0NEFpeTZsRWtMcjVUTENaZjdZSUF6VmtGeGU4aEhWbnFSb20ta2x5X3BvQVdPek9NWGFmNjNMMVUyWWhFejJyOGlabHFvS2h3ZmYtYXpaWFhTSU1OQQ?oc=5",
@@ -3373,11 +3357,43 @@
           "duration": "medium",
           "confidence": 0.45,
           "relevance": 1.0,
-          "novelty": 0.783,
+          "novelty": 0.889,
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "45eef483ae35ec02d1d3",
           "firstSeenAt": "2026-12-04T08:19:34+00:00"
+        },
+        {
+          "title": "United Parcel Service (NYSE:UPS): A High-Yield Dividend Stock With Strong Quality Ratings, But Sustainability Questions - ChartMill",
+          "source": "ChartMill",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZ0ZKdGl1LVRPQ1hfdmVwWWZVVGwxYUZ5RkVtRGdGd3J0cG1iVndRRjFiZG03MU9zaEljMWpNdnlnMnJiUEN6eG5aUUFfWXRnM1A4QkhFVlNyZDBrVWdDc0t0eGNmdTg1ZFhKVWF6aTEyZFFhc3NCc1ktb3JHeHZ3NWFaOUk4OUFNc01VYWNBdlJzMTh1ZWJYTVBOZmxoSEw2VXQ4NlM5NmQxUmV0RTVoZ2ZINzdVZ0dwbHZMbThmV01helo3RWM2OGhPSXBPZ0c5YkM0VnhPQUpZd0E5aXREQnJVaGo5cTAzRXRIZnNnZkQ5UElibGhCOQ?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 10:20:36 GMT",
+          "sentiment": "neutral",
+          "eventType": "producto",
+          "duration": "medium",
+          "confidence": 0.45,
+          "relevance": 1.0,
+          "novelty": 0.783,
+          "entityMatched": true,
+          "impactWeight": 0.0,
+          "id": "9985436d7d50a13f5543",
+          "firstSeenAt": "2026-12-05T16:29:22+00:00"
+        },
+        {
+          "title": "UPS stock price today - JournalArta",
+          "source": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYWRNV3g0TEUyM2ZPQzFyd01IV3JjQkpiYTFyMzdlUVhGaHhJZERNakpfRE1TcjE1Y2FqTXRnQkdFRU9nMHpSQ1gwVUtCV0RteTNMS0tIcnRfcWNuVGlfbWs1RDhTRmp4VUc5TVJwamY5MzF2TUl6X1ZuenpjRGJHbWZXaG8wRm44MTRuTFA2enJuR0kxY1MzQl9QUm5ZMWtxQk9xRWlR?oc=5",
+          "publishedAt": "Tue, 01 Dec 2026 15:59:57 GMT",
+          "sentiment": "neutral",
+          "eventType": "mercado",
+          "duration": "temporary",
+          "confidence": 0.45,
+          "relevance": 0.69,
+          "novelty": 0.833,
+          "entityMatched": true,
+          "impactWeight": 0.0,
+          "id": "1117937dcc8a5d30619a",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
         },
         {
           "title": "United Parcel Service (UPS) Leans On Premium Freight, But Is The Valuation Already Fair? - Simply Wall St",
@@ -3410,22 +3426,6 @@
           "impactWeight": 0.0,
           "id": "6eb6b8cb1d20845a5165",
           "firstSeenAt": "2026-12-04T11:06:51+00:00"
-        },
-        {
-          "title": "Here's What a $10,000 Investment in UPS Stock Could Be Worth in 3 Years - The Motley Fool",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZHp3MktvVkl5R0ljNFZKMzRXQ2x3Z1c3X1NhU3hPSGNZd1JTT3dhS2hiVkxTWDNVaVFYYk54Y0h6MWJRQWs2aDdJcjJocS1scmtRQ090cGtyVS1CVGpzMHlrbUQwWGMzc3NuXzBQWjNLSlJWTHJHT0wxUHgtY09oVXJpT1pCX3RrcUY0ODdaQlloT0JXYnNCSg?oc=5",
-          "publishedAt": "Wed, 04 Nov 2026 08:00:00 GMT",
-          "sentiment": "neutral",
-          "eventType": "mercado",
-          "duration": "temporary",
-          "confidence": 0.45,
-          "relevance": 0.69,
-          "novelty": 0.85,
-          "entityMatched": true,
-          "impactWeight": 0.0,
-          "id": "d2759e3fe09646caec31",
-          "firstSeenAt": "2026-12-06T03:19:49+00:00"
         }
       ]
     },
@@ -3517,6 +3517,22 @@
           "firstSeenAt": "2026-12-04T23:58:52+00:00"
         },
         {
+          "title": "Advanced Micro Devices (AMD) Grapples With AI Demand Questions After A Major Customer Misses By 20% - Yahoo Finance",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb1hWNWdfQ0t6Y3BhbUxZdkNzbjdMUlllRTN5N21KSWhsbW5kRmc2RFJ3Y2lIUHVHME1fZXp4bWRsSi05eG5qc1EyUEFJck55dmN5b3dVaDlCbElWaEdTcVdSTDhpRWFRMktYT0ZtSUdSTDlnZHhhb1EtQVdMX3BUQVZxbTVOWmRwZl9TRjYxaGRfSG5uUkNlNnlHaUdWQkll?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 18:08:52 GMT",
+          "sentiment": "neutral",
+          "eventType": "mercado",
+          "duration": "temporary",
+          "confidence": 0.45,
+          "relevance": 1.0,
+          "novelty": 0.722,
+          "entityMatched": true,
+          "impactWeight": 0.0,
+          "id": "3068454a99fd26da731d",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
+        },
+        {
           "title": "Why Advanced Micro Devices Stock Is Down Today - The Motley Fool",
           "source": "The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdGctRVFVdGdQeW5ic0N3MFY3QTZQMW5NLWFYa0FaYjZKVVd6SjhaQ3dDTFcwcV9uWnlROTVHYW5QLVdWSkx2WFJ2ZGxqbldtcFRfSmJjOGQ1VjFmN2NQbjFLamZlMTNCS2F6S1h3QTlTQkZwa0N1RGVTQWlTcFdNSDk0cEJFbmhoSV9GOC1VVTdVYW8?oc=5",
@@ -3546,22 +3562,6 @@
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "539a7ced7c06c2ad90ec",
-          "firstSeenAt": "2026-12-05T16:29:22+00:00"
-        },
-        {
-          "title": "Why Advanced Micro Devices Stock Is Down Today - Nasdaq",
-          "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFhtVmpiMGpIUlRKOU1MNzhfUk5nU3VDU0UteXBMQnhKZjhXMC1Hd0w4T1BTajNrZTVqTWROeWl0SnhicWVLNkF6N0thRklyNF9WRVEyR0tPX3diQXJfbjZ5Y3F1eTRDa01hQUFQamkzcjA0VXlCVWkwaDByYXZvY3laWQ?oc=5",
-          "publishedAt": "Fri, 04 Dec 2026 18:35:00 GMT",
-          "sentiment": "neutral",
-          "eventType": "mercado",
-          "duration": "temporary",
-          "confidence": 0.45,
-          "relevance": 1.0,
-          "novelty": 0.3,
-          "entityMatched": true,
-          "impactWeight": 0.0,
-          "id": "23baad88dae62a4e08f3",
           "firstSeenAt": "2026-12-05T16:29:22+00:00"
         }
       ]
@@ -3606,22 +3606,6 @@
           "firstSeenAt": "2026-12-04T08:19:34+00:00"
         },
         {
-          "title": "Commentary: How a thuggish White House and feckless board led Intel to give 10% of its stock to Trump for free - Los Angeles Times",
-          "source": "Los Angeles Times",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObnZDS19uOWlQUzNCN1JvdUlqbUJmSU1KdEs0NFJBZWoya3VGbjRJbmktZmxRSVBqaUNZMmF5aTZtNExael9McXRCQTdqRk9QNTNmRVZiN1lzWjZaeEE4WGhxaDdwZGxjeFdNQ01WanFwWVUxZ2JDa1plMGVGai02NWRLVnNOMDRRM2pEMV9id3J1ZktUYVdlbzRKdTFiOUhCMUhFZlRMXzllYjM4am1jUDNNQ052c2FfNGZONF9tZi12RndveTdpLU1rR05RVEZKRGFXWWpjb24tcW5OZHVKbWplcFN5ZGlMRFdBSUV3?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 11:00:00 GMT",
-          "sentiment": "neutral",
-          "eventType": "mercado",
-          "duration": "temporary",
-          "confidence": 0.45,
-          "relevance": 0.69,
-          "novelty": 0.931,
-          "entityMatched": true,
-          "impactWeight": 0.0,
-          "id": "c021cc5a9c56a05f3751",
-          "firstSeenAt": "2026-12-06T03:19:49+00:00"
-        },
-        {
           "title": "Why Is Intel Stock Dropping Today? - Nasdaq",
           "source": "Nasdaq",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6ODh1OFZPZnNnSHlBcXNpTW1hQ2UwdWVtRUtuRmNkS0o0LTN5alZXamlvVGVvekZYejkzRGN2MkpxNmNLcmg0azQ5VFZQakJRdFR0TEwyUU5SdHp0MnZzM1RyakpYeUxFOWFXSFd5SQ?oc=5",
@@ -3638,20 +3622,20 @@
           "firstSeenAt": "2026-12-03T13:14:59+00:00"
         },
         {
-          "title": "Intel Stock $58.51: 7% Drop Erases the Tesla Talks Rally - FinanceFeeds",
-          "source": "FinanceFeeds",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdzNlR3F5V3FOZzVJcmlVWWhsWS1FeWV0RXhMM1VkazFlVGxFb09Relc3WnU0dXVQa016QVdhdnhYZ3BTejhTWTVXOE15QWVodFk2Z3BOajVfMFZ0bThvMzFHRkJHM3ZsaVlET2VmMC1tc3AxZ0U3X1FEZW9HUEh2clBKcTlzYWtmVm5SYXB0aFBPaTU1R3ZpN1lPM3B3RUo3bGRGbU5aQUpkQXI5WEV3cnJxN0xteTRVQ0lCSDdB?oc=5",
-          "publishedAt": "Sat, 05 Dec 2026 13:17:28 GMT",
+          "title": "Intel Paid $6.7B for McAfee; in Intel Stock, $18.3B Now - FourWeekMBA",
+          "source": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeXdNMC11UlZNd3ZmeWp2SDhjZER4cEpZX1Bsak5NVDgzVnFaRGtITVNJZ1ZvOWQ0VjhkVWFtQzVHMEhSUkp1U1ZLYS1IVm9zTjd0V1NQVW5ZY2JRaVppblBCeU1qRDVIUE9scFNyS1B3SXZLTHpwNEowSVZDX3ZJaEdpcnhoZw?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 21:56:58 GMT",
           "sentiment": "neutral",
           "eventType": "mercado",
           "duration": "temporary",
           "confidence": 0.45,
           "relevance": 0.69,
-          "novelty": 0.833,
+          "novelty": 0.818,
           "entityMatched": true,
           "impactWeight": 0.0,
-          "id": "159fd3221747794b431e",
-          "firstSeenAt": "2026-12-05T16:29:22+00:00"
+          "id": "6d7bbd20190c2dbf7c41",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
         },
         {
           "title": "Can Intel Stock Jump 30%? - Trefis",
@@ -3679,7 +3663,7 @@
           "duration": "temporary",
           "confidence": 0.45,
           "relevance": 0.69,
-          "novelty": 0.87,
+          "novelty": 0.885,
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "0799e134c646ab3459d7",
@@ -3695,11 +3679,27 @@
           "duration": "temporary",
           "confidence": 0.45,
           "relevance": 0.85,
-          "novelty": 0.87,
+          "novelty": 0.833,
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "bb550ba36f0478f5d1d1",
           "firstSeenAt": "2026-12-05T22:51:06+00:00"
+        },
+        {
+          "title": "Intel Stock Could Surprise Investors With a Stronger Comeback in 2027 - 24/7 Wall St.",
+          "source": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZFpGTGxFQVhlSDBlOVMyc3Q1Z05IbWQ4QmpadVdiT3lUQkQyZldVRzI3UzFhUHBmV3I0VnkzaDM0RkZJUTZRT1JoYmM3UVU4cEJUYmNyZXJjMF9BcVdmNHhhdG9MUFdlU3Q5X3VESVVmVFAxMS00b0pKS1F6clQwX3FDdTNIT0htM19uaVlBYWwzQWx6RW84TmEzMWVCX1IzejhtSW5ZOWw2c3A0X25NRmk2Zw?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 13:47:00 GMT",
+          "sentiment": "neutral",
+          "eventType": "mercado",
+          "duration": "temporary",
+          "confidence": 0.45,
+          "relevance": 0.69,
+          "novelty": 0.846,
+          "entityMatched": true,
+          "impactWeight": 0.0,
+          "id": "6da2732e876be2f8093d",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
         }
       ]
     },
@@ -3842,10 +3842,10 @@
     },
     "CRM": {
       "ticker": "CRM",
-      "newsScore": 58.1,
+      "newsScore": 57.9,
       "signal": "positive",
       "urgency": "high",
-      "signalStrength": 16.2,
+      "signalStrength": 15.8,
       "items": [
         {
           "title": "Salesforce Guidance Revives Debate Over Organic Growth Amid Acquisitions - Investor's Business Daily",
@@ -3880,20 +3880,20 @@
           "firstSeenAt": "2026-12-06T03:19:49+00:00"
         },
         {
-          "title": "Sam Altman Showed Up on Salesforce’s Earnings Call. CRM Stock Still Sank 10% - Yahoo Finance",
+          "title": "Salesforce (CRM) Stock Slides After Q3 Earnings: Buy the Dip? - Yahoo Finance",
           "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd2RvZFNSM3RXclJ5UUJyWVBDeEM3eVJCcTFEM0JyUHdGeHFzbFdOZHdYSnAzVUxUWEVYOGFHV0k5OVBYX0dqWkJlMGx3ZklUT282ay05SG0xaFVFSkpaM3JnZUJlT3VmVUJNYmRkVWdzTm5sUnlGRTAyR09MMkJVVkd3NTJyQ1BTUjUtZkF0ZHFZaE9ZcnN6d29BbFg1cDRFM0V1ZA?oc=5",
-          "publishedAt": "Thu, 03 Dec 2026 12:57:14 GMT",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY016MV9NZXBhLWdNMnZTbl9Ed0JaRnJ3NXd0ZWtoZkJ0QkZiRTJQeFZJSVNVMFNQQ2R4bmFXWXNMOGg3RzFvbExLOVM3a2o1d3dHNUdMQTNXbTRqZWc2UVJtb3NpVG9ibFBxQk8yYmg4SjFPVlYzRFRFcFV1T1JZSHNQd0w4bWNFSHN0SGF3UXJoOFNZYy1TTERrQQ?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 23:59:00 GMT",
           "sentiment": "neutral",
           "eventType": "resultados",
           "duration": "medium",
           "confidence": 0.45,
           "relevance": 0.85,
-          "novelty": 0.952,
+          "novelty": 0.95,
           "entityMatched": true,
           "impactWeight": 0.0,
-          "id": "9b6bdace33e986dbe247",
-          "firstSeenAt": "2026-12-06T03:19:49+00:00"
+          "id": "1b86fb717b57ef772974",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
         },
         {
           "title": "Salesforce Stock Slumps as Stronger Dollar Will Weigh on Results - WSJ",
@@ -3905,27 +3905,11 @@
           "duration": "temporary",
           "confidence": 0.45,
           "relevance": 0.69,
-          "novelty": 0.895,
+          "novelty": 0.889,
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "eb9c9a4c3f7cac3dda06",
           "firstSeenAt": "2026-12-05T22:51:06+00:00"
-        },
-        {
-          "title": "Salesforce (CRM) Stock Slides After Q3 Earnings: Buy the Dip? - Zacks Investment Research",
-          "source": "Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDNOU2xxYnJsVVozTDNabTZkR181X1pOWkxxSDkyRTA3QXM5MTBSRkpBWTBKbVJQMmJUczNrS1lpLWtrRVZSeDZsUWJqbE9tQXB4WWdQcXJhWjhyOWx1bjNiVlpCQ0xFS0VqYncteVp6aWNqZUI3S0FrWHRhOWZ1WUxqWlltVk5lY0dRTFFzdjR4M3lWN3VhT21oZUdFOHM?oc=5",
-          "publishedAt": "Fri, 04 Dec 2026 00:02:46 GMT",
-          "sentiment": "neutral",
-          "eventType": "resultados",
-          "duration": "medium",
-          "confidence": 0.45,
-          "relevance": 0.85,
-          "novelty": 0.8,
-          "entityMatched": true,
-          "impactWeight": 0.0,
-          "id": "a866221751d8810faaa0",
-          "firstSeenAt": "2026-12-06T03:19:49+00:00"
         },
         {
           "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth - MarketWatch",
@@ -3937,9 +3921,9 @@
           "duration": "medium",
           "confidence": 0.58,
           "relevance": 0.69,
-          "novelty": 0.85,
+          "novelty": 0.842,
           "entityMatched": true,
-          "impactWeight": 0.3402,
+          "impactWeight": 0.337,
           "id": "31228d4d882080cc2af3",
           "firstSeenAt": "2026-12-05T22:51:06+00:00"
         },
@@ -3960,20 +3944,36 @@
           "firstSeenAt": "2026-12-05T07:26:55+00:00"
         },
         {
-          "title": "Let Me Show You The Real Salesforce (Rating Upgrade) (NYSE:CRM) - Seeking Alpha",
-          "source": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcVBkSjBtSkNUU0I4aHBJLW9TeldndERhSVJtbmZ5Q0tRSHkwaDc3RGRZVE05U0hYbUtxdFJCeWRGbG1hbk95XzlQZms3Q3hBLUxoTlZzQmlqMFlNWTZNTmlKYXQ3Q0swX3d3NDVDT3k0Q0duVDBtSEhUbTkwQVA4SDhNYmV2MTZCUFlZZ19YclA1VV9WU3c?oc=5",
-          "publishedAt": "Thu, 03 Dec 2026 12:16:40 GMT",
+          "title": "Salesforce Stock Tanks Despite Earnings Beat as 2027 Forecast Disappoints - Salesforce (NYSE:CRM) - Benzinga",
+          "source": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSjh6OEVqLTlHRHZmZG5MeW11M0JxR3lORlZDSmwtbE1peEJhWHlBVllMU2dWLWROTjU0OVNjbms4MExoYU1vYjZCREcxZHhVUkdCSHlEMVFLd182dE81NEVfLVpfWWxzM3pwUjNSZ2FNaVBIOUpzdE02MmhWR3lXOHU4ZlRKeHp0bHUtOW02MEgzMjJER2lRazFNSzV4MW50V2xtMzJTMUFTM294SHdrdGVWLVhIcThpNTZtbEJsdw?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 21:22:00 GMT",
           "sentiment": "positive",
-          "eventType": "mercado",
-          "duration": "temporary",
+          "eventType": "resultados",
+          "duration": "medium",
           "confidence": 0.58,
           "relevance": 0.85,
-          "novelty": 0.857,
+          "novelty": 0.789,
           "entityMatched": true,
-          "impactWeight": 0.4226,
-          "id": "fdc9b0516270e9219de9",
-          "firstSeenAt": "2026-12-06T03:19:49+00:00"
+          "impactWeight": 0.3892,
+          "id": "2f75f4ab2338df4dab2b",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
+        },
+        {
+          "title": "Why Salesforce Stock Fell Today - The Motley Fool",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sWEZpU3Jlb2Z4d1BjOXVEWWlpb0ZlcE9QX0ZVTHg5LXBNWnI1SUpHWXZvUGUyTzI2Szk3ekEyQ242ZTEzOHd3LVc1SmRZSVpUbGZOVTlyaWs1alpTOUJEZDlSZWJzeDNYM29RVVJ4cjlPaktlT2ZKdW5nT0lOV0U?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 23:05:02 GMT",
+          "sentiment": "neutral",
+          "eventType": "mercado",
+          "duration": "temporary",
+          "confidence": 0.45,
+          "relevance": 0.69,
+          "novelty": 0.812,
+          "entityMatched": true,
+          "impactWeight": 0.0,
+          "id": "0d993ac4a86b27e007b0",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
         }
       ]
     },
@@ -4253,10 +4253,10 @@
     },
     "NFLX": {
       "ticker": "NFLX",
-      "newsScore": 54.5,
+      "newsScore": 52.8,
       "signal": "neutral",
       "urgency": "high",
-      "signalStrength": 9.1,
+      "signalStrength": 5.6,
       "items": [
         {
           "title": "Netflix vs. Amazon: Which Stock Holds Up Better If Streaming Growth Keeps Slowing? - Yahoo Finance",
@@ -4323,20 +4323,20 @@
           "firstSeenAt": "2026-12-03T13:14:59+00:00"
         },
         {
-          "title": "Can Netflix Stock Bounce Here As Growth Slows? - Trefis",
+          "title": "What Will Move Netflix Stock Over Six Months? - Trefis",
           "source": "Trefis",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOXzZnWGdETl8wYnF4MHVWVTZqTnIyTm5yaTQ2YVRqMjlwZkpBVU4zOERhcHA2NUZkbVpORVk1aUZ4bXFuc3REamJtYTNUaGRUMk5LNXJoalkzQzBGUGJzZ3NrLURpdk53aDlUeHVhSTBmRi1aUm5ENmZlWHNwdklTcldEUXNUaEh1a1NKQW1WYmpzdWJpN0pMVWxnVEd5OF9mbWc3VnZyS1g3QQ?oc=5",
-          "publishedAt": "Fri, 04 Dec 2026 09:36:47 GMT",
-          "sentiment": "positive",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMkhFNWhwSExwQUpwT2dsSU5hRVVlRHYwQmFLOFNjWV9oR0lKYVdza3I1UDhrNU93a0N4YnBHUFBGeEhQRFpxVkxQbnBxTVNmRHJtODlTOXRCdTR6V2ZSTUxpS1NIWUtPQWVwOU9zT0g3bm14cWc4UUs5SXgxS2tjWm41NUJtamo3eEhVRERpVDQ4NXRvU3dpeXB1bXkyMV9DT2x5Nk54QWU?oc=5",
+          "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
+          "sentiment": "neutral",
           "eventType": "mercado",
           "duration": "temporary",
-          "confidence": 0.58,
+          "confidence": 0.45,
           "relevance": 0.69,
-          "novelty": 0.824,
+          "novelty": 0.875,
           "entityMatched": true,
-          "impactWeight": 0.3296,
-          "id": "5a0e0d1cc1476a646cd3",
-          "firstSeenAt": "2026-12-04T11:06:51+00:00"
+          "impactWeight": 0.0,
+          "id": "376be4e9dc82ec0ba607",
+          "firstSeenAt": "2026-12-06T03:49:47+00:00"
         },
         {
           "title": "Netflix Stock Remains Near 52-Week Low as Shares Struggle to Recover - Benzinga",
@@ -4348,7 +4348,7 @@
           "duration": "temporary",
           "confidence": 0.45,
           "relevance": 0.69,
-          "novelty": 0.875,
+          "novelty": 0.882,
           "entityMatched": true,
           "impactWeight": 0.0,
           "id": "26d03282c0156fb62cd7",
@@ -4399,7 +4399,7 @@
           "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
           "source": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-          "publishedAt": "Sat, 05 Dec 2026 14:03:48 GMT",
+          "publishedAt": "Sun, 06 Dec 2026 01:22:17 GMT",
           "sentiment": "neutral",
           "eventType": "mercado",
           "duration": "temporary",
