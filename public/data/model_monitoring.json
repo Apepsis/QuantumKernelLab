@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T03:20:29+00:00",
+  "generatedAt": "2026-12-07T03:38:17+00:00",
   "mode": "live",
   "status": "healthy",
   "data": {
     "predictionCoverage": 1.0,
     "predictionsPublished": 96,
     "predictionsExpected": 96,
-    "marketDataAgeHours": 0.011,
+    "marketDataAgeHours": 0.018,
     "providerErrors": 0
   },
   "featureDrift": {
@@ -29,12 +29,12 @@
       {
         "feature": "drawdown_252",
         "referenceMean": -0.11959983,
-        "latestMean": -0.21364446,
+        "latestMean": -0.21364447,
         "standardizedShift": -0.73354
       },
       {
         "feature": "vol_20",
-        "referenceMean": 0.29295715,
+        "referenceMean": 0.29295714,
         "latestMean": 0.42081813,
         "standardizedShift": 0.72313
       },
@@ -58,8 +58,8 @@
       },
       {
         "feature": "vol_60",
-        "referenceMean": 0.30518016,
-        "latestMean": 0.38329909,
+        "referenceMean": 0.30518015,
+        "latestMean": 0.38329908,
         "standardizedShift": 0.49849
       }
     ]
