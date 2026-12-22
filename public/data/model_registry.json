@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-21T01:22:55+00:00",
+  "generatedAt": "2026-12-22T03:24:05+00:00",
   "mode": "live",
   "champion": {
     "key": "statistical",
     "version": "transparent-research-v4.0",
     "metrics": {
-      "totalReturn": 5.781044933292605,
-      "cagr": 0.25256306882764434,
-      "sharpe": 0.6996347081495509,
-      "sortino": 1.343630679267966,
-      "maxDrawdown": -0.5925005343531238,
-      "volatility": 0.47175383357214296,
+      "totalReturn": 5.541859177703957,
+      "cagr": 0.2472825488154431,
+      "sharpe": 0.6896552414366612,
+      "sortino": 1.3260644752809496,
+      "maxDrawdown": -0.5925004531043885,
+      "volatility": 0.4723233541741594,
       "hitRate": 0.6176470588235294,
-      "alpha": 0.08815949400917794,
-      "beta": 2.13204481877712,
+      "alpha": 0.08445928482866552,
+      "beta": 2.1266280490736285,
       "observations": 34
     }
   },
@@ -21,15 +21,15 @@
     "key": "riskControlled",
     "version": "risk-controlled-v5.0",
     "metrics": {
-      "totalReturn": 0.5995456087995901,
-      "cagr": 0.056816543835004785,
-      "sharpe": 0.5739668365014541,
-      "sortino": 0.9035997980307257,
-      "maxDrawdown": -0.1543962440185277,
-      "volatility": 0.10638415553277289,
+      "totalReturn": 0.5814284532371452,
+      "cagr": 0.055401225011927346,
+      "sharpe": 0.5639790907691068,
+      "sortino": 0.8825572642210057,
+      "maxDrawdown": -0.15439623387857315,
+      "volatility": 0.10574654524959683,
       "hitRate": 0.6176470588235294,
-      "alpha": 0.0021697778361524714,
-      "beta": 0.5190608703434321,
+      "alpha": 0.0011037408124213305,
+      "beta": 0.5159228817805737,
       "observations": 34
     },
     "rules": {
@@ -48,11 +48,11 @@
             "JPM",
             "GS"
           ],
-          "grossExposure": 0.516609,
-          "cashWeight": 0.483391,
-          "maxPositionWeight": 0.103322,
+          "grossExposure": 0.516607,
+          "cashWeight": 0.483393,
+          "maxPositionWeight": 0.103321,
           "spyAboveSma200": true,
-          "estimatedAnnualVolatility": 0.232284,
+          "estimatedAnnualVolatility": 0.232285,
           "dailyCvarProxy": 0.01559255
         },
         {
@@ -61,14 +61,14 @@
             "TSLA",
             "BAC",
             "GS",
-            "JPM",
-            "CVX"
+            "CVX",
+            "JPM"
           ],
           "grossExposure": 0.141386,
           "cashWeight": 0.858614,
           "maxPositionWeight": 0.028277,
           "spyAboveSma200": false,
-          "estimatedAnnualVolatility": 0.848742,
+          "estimatedAnnualVolatility": 0.848743,
           "dailyCvarProxy": 0.01559255
         },
         {
@@ -80,11 +80,11 @@
             "GE",
             "CVX"
           ],
-          "grossExposure": 0.183812,
-          "cashWeight": 0.816188,
-          "maxPositionWeight": 0.036762,
+          "grossExposure": 0.183813,
+          "cashWeight": 0.816187,
+          "maxPositionWeight": 0.036763,
           "spyAboveSma200": true,
-          "estimatedAnnualVolatility": 0.65284,
+          "estimatedAnnualVolatility": 0.652839,
           "dailyCvarProxy": 0.01559255
         },
         {
@@ -94,13 +94,13 @@
             "NVDA",
             "AAPL",
             "AMZN",
-            "NFLX"
+            "ADBE"
           ],
-          "grossExposure": 0.254512,
-          "cashWeight": 0.745488,
-          "maxPositionWeight": 0.050902,
+          "grossExposure": 0.269066,
+          "cashWeight": 0.730934,
+          "maxPositionWeight": 0.053813,
           "spyAboveSma200": true,
-          "estimatedAnnualVolatility": 0.471491,
+          "estimatedAnnualVolatility": 0.445987,
           "dailyCvarProxy": 0.01559255
         },
         {
@@ -160,19 +160,19 @@
             "GS",
             "CRM"
           ],
-          "grossExposure": 0.467366,
-          "cashWeight": 0.532634,
+          "grossExposure": 0.467365,
+          "cashWeight": 0.532635,
           "maxPositionWeight": 0.093473,
           "spyAboveSma200": true,
-          "estimatedAnnualVolatility": 0.256758,
+          "estimatedAnnualVolatility": 0.256759,
           "dailyCvarProxy": 0.01559255
         },
         {
           "date": "2021-09-21",
           "tickers": [
             "NVDA",
-            "GS",
             "GE",
+            "GS",
             "CAT",
             "GOOGL"
           ],
@@ -302,13 +302,13 @@
             "AMZN",
             "NVDA",
             "AMD",
-            "META"
+            "INTC"
           ],
-          "grossExposure": 0.21788,
-          "cashWeight": 0.78212,
-          "maxPositionWeight": 0.043576,
+          "grossExposure": 0.229493,
+          "cashWeight": 0.770507,
+          "maxPositionWeight": 0.045899,
           "spyAboveSma200": true,
-          "estimatedAnnualVolatility": 0.550761,
+          "estimatedAnnualVolatility": 0.522892,
           "dailyCvarProxy": 0.01559255
         },
         {
@@ -349,8 +349,8 @@
             "UBER",
             "AMD",
             "UPS",
-            "TSLA",
-            "BAC"
+            "BAC",
+            "TSLA"
           ],
           "grossExposure": 0.374166,
           "cashWeight": 0.625834,
@@ -368,11 +368,11 @@
             "GS",
             "COST"
           ],
-          "grossExposure": 0.571876,
-          "cashWeight": 0.428124,
+          "grossExposure": 0.571877,
+          "cashWeight": 0.428123,
           "maxPositionWeight": 0.114375,
           "spyAboveSma200": true,
-          "estimatedAnnualVolatility": 0.209836,
+          "estimatedAnnualVolatility": 0.209835,
           "dailyCvarProxy": 0.01559255
         },
         {
@@ -400,8 +400,8 @@
             "NKE",
             "AAPL"
           ],
-          "grossExposure": 0.595774,
-          "cashWeight": 0.404226,
+          "grossExposure": 0.595773,
+          "cashWeight": 0.404227,
           "maxPositionWeight": 0.119155,
           "spyAboveSma200": true,
           "estimatedAnnualVolatility": 0.201419,
@@ -412,15 +412,15 @@
           "tickers": [
             "WMT",
             "JNJ",
-            "MCD",
             "UNH",
+            "MCD",
             "HD"
           ],
-          "grossExposure": 0.606108,
-          "cashWeight": 0.393892,
+          "grossExposure": 0.606109,
+          "cashWeight": 0.393891,
           "maxPositionWeight": 0.121222,
           "spyAboveSma200": true,
-          "estimatedAnnualVolatility": 0.197985,
+          "estimatedAnnualVolatility": 0.197984,
           "dailyCvarProxy": 0.01559255
         },
         {
@@ -432,8 +432,8 @@
             "AAPL",
             "COST"
           ],
-          "grossExposure": 0.701937,
-          "cashWeight": 0.298063,
+          "grossExposure": 0.701936,
+          "cashWeight": 0.298064,
           "maxPositionWeight": 0.140387,
           "spyAboveSma200": true,
           "estimatedAnnualVolatility": 0.170956,
@@ -448,11 +448,11 @@
             "NFLX",
             "CRM"
           ],
-          "grossExposure": 0.337976,
-          "cashWeight": 0.662024,
+          "grossExposure": 0.337975,
+          "cashWeight": 0.662025,
           "maxPositionWeight": 0.067595,
           "spyAboveSma200": true,
-          "estimatedAnnualVolatility": 0.355055,
+          "estimatedAnnualVolatility": 0.355056,
           "dailyCvarProxy": 0.01559255
         },
         {
@@ -516,7 +516,7 @@
           "cashWeight": 0.643096,
           "maxPositionWeight": 0.071381,
           "spyAboveSma200": true,
-          "estimatedAnnualVolatility": 0.336225,
+          "estimatedAnnualVolatility": 0.336224,
           "dailyCvarProxy": 0.01559255
         },
         {
@@ -590,15 +590,15 @@
     "key": "statistical",
     "version": "transparent-research-v4.0",
     "metrics": {
-      "totalReturn": 5.781044933292605,
-      "cagr": 0.25256306882764434,
-      "sharpe": 0.6996347081495509,
-      "sortino": 1.343630679267966,
-      "maxDrawdown": -0.5925005343531238,
-      "volatility": 0.47175383357214296,
+      "totalReturn": 5.541859177703957,
+      "cagr": 0.2472825488154431,
+      "sharpe": 0.6896552414366612,
+      "sortino": 1.3260644752809496,
+      "maxDrawdown": -0.5925004531043885,
+      "volatility": 0.4723233541741594,
       "hitRate": 0.6176470588235294,
-      "alpha": 0.08815949400917794,
-      "beta": 2.13204481877712,
+      "alpha": 0.08445928482866552,
+      "beta": 2.1266280490736285,
       "observations": 34
     }
   },
@@ -611,15 +611,9 @@
   "qualifiedThisRun": false,
   "qualificationStreak": 0,
   "requiredStreak": 3,
-  "lastQualificationDate": "2026-12-21",
+  "lastQualificationDate": "2026-12-22",
   "decision": "Permanece como challenger hasta cumplir todos los criterios en tres ejecuciones diarias consecutivas.",
   "history": [
-    {
-      "date": "2026-11-22",
-      "qualified": false,
-      "streak": 0,
-      "champion": "statistical"
-    },
     {
       "date": "2026-11-23",
       "qualified": false,
@@ -790,6 +784,12 @@
     },
     {
       "date": "2026-12-21",
+      "qualified": false,
+      "streak": 0,
+      "champion": "statistical"
+    },
+    {
+      "date": "2026-12-22",
       "qualified": false,
       "streak": 0,
       "champion": "statistical"
